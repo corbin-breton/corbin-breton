@@ -7,8 +7,8 @@ I'm an active contributor to [OpenClaw](https://github.com/openclaw/openclaw), w
 **What I'm building:**
 
 - **[OpenClaw](https://github.com/openclaw/openclaw)**: Contributing to the open-source AI assistant platform. Built the `inference-guard` plugin for single-GPU resource scheduling and the `model-switch` extension for seamless local LLM switching.
-- **XMV**: A CLI tool for smart file moves and refactors, built for agents to keep workspaces and reference paths in sync.
-- **Keats**: A personal AI assistant project. Early days.
+- **[XMV](https://github.com/corbin-breton/xmv)**: A CLI tool for smart file moves and refactors, built for agents to keep workspaces and reference paths in sync.
+- **[Keats](https://keats-ai.dev/)**: A personal AI assistant project. Early days.
 
 **Tools of the trade:**
 
